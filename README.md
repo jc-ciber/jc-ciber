@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Olá, eu sou José Cezar Ferreira
 
-<!--
-**jc-ciber/jc-ciber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Fisioterapeuta com experiência hospitalar  
+💻 Estudante de Cibersegurança  
+🚀 Em transição de carreira para a área de Tecnologia  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mim
+Atualmente estou migrando da área da saúde para a tecnologia, com foco em **Cibersegurança**.  
+
+Tenho base em **lógica de programação** e já estudei **Java**, além de estar aprofundando meus conhecimentos em **segurança da informação e redes**.
+
+---
+
+## 🛠 Tecnologias e Ferramentas
+- Java  
+- Git e GitHub  
+- Lógica de Programação  
+
+---
+
+## 📚 Atualmente estudando
+- Cibersegurança  
+- Redes de Computadores  
+- Segurança da Informação  
+
+---
+
+## 📫 Contato
+- LinkedIn: (https://www.linkedin.com/in/jos%C3%A9-cezar-ferreira-neto/?skipRedirect=true)
